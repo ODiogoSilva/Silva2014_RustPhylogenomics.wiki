@@ -11,7 +11,7 @@ In order to use this script, however, a mySQL data base has to be configured and
 Some level of configuration can be done by editing the lines 27-56 of the orthomcl_pipeline script. For most variables there is information documented in the script explaining their use and function.
 
 * __config\_file__: String. The name of the OrthoMCL configuration file. This file must be in the working directory when executing the script.
-* __Name\_separator__: String. Although the original proteome files are not modified, a number of processed files for each proteome will be created during this analysis, and it is advisable to change their file names to a short and homogeneous code. To facilitate the processing of the proteome files, file names should start with something like Homo_sapiens[something else].fasta, for example. With this variable, the user may change the symbol that separates the genus name from the specific epithet, so that the final processed files are something like Hosap.fasta, continuing from the example above.
+* __Name\_separator__: String. Although the original proteome files are not modified, a number of processed files for each proteome will be created during this analysis, and it is advisable to change their file names to a short and homogeneous code. To facilitate the processing of the proteome files, file names should start with something like Homo_sapiens[something else].fasta, for example. With this variable, the user may change the symbol that separates the genus name from the specific epithet, so that the final processed files are something like Hosap.fasta, continuing from the example above. If the files are already in code format, the "-c" option can be used and the file names will remain the same.
 * __min\_lenght__: Interger. The minimum lenght allowed for proteins. It is set to 10 residues by default, which is also the suggested value in the OrthoMCL user guide. 
 * __max\_percent\_stop: Interget. The maximum percent of stop codons for each sequence. It is set to 20% by default, which is also the suggested value in the OrthoMCL user guide.
 * __database\_name__: String. The name of the BLAST database that will be created based on the provided proteome files
@@ -28,4 +28,6 @@ Some level of configuration can be done by editing the lines 27-56 of the orthom
 The usage of orthomcl_pipeline.py was designed to be extremely simple. In the most simple instance, and assuming that the OrthoMCL configuration file is in the current working directory, it can be executed simply by:
 
 `orthomcl_pipeline.py -in /path/to/proteome/directory -n`
+
+Using the "-n" flag will run the complete pipeline. Using other flags will run different components of the pipeline. For example, using the "-a" flag will only parse the proteome files, produce the compliant fasta files and prepare files for the BLAST database. The "-p" flag will only perform a check on the original proteome files to check for duplicate entries. The "-na" flag will run all components of the pipeline except the AdjustFasta (executed in the "-a" flag). 
 
