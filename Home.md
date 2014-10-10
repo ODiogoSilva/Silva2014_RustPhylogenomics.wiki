@@ -5,6 +5,15 @@ This is a wiki providing additional information on how to use the scripts develo
 ### Ortholog detection and processing:
 
 * [orthomcl_pipeline](https://github.com/ODiogoSilva/Silva2014_RustPhylogenomics/wiki/OrthoMCL-pipeline)
+* [orthomcl_toolbox](https://github.com/ODiogoSilva/Silva2014_RustPhylogenomics/wiki/OrthoMCL-toolbox)
+
+### Alignment processing:
+
+* [alignment_filter](https://github.com/ODiogoSilva/Silva2014_RustPhylogenomics/wiki/Alignment-filter)
+
+### Codeml output processing:
+
+* [codeml_parser](https://github.com/ODiogoSilva/Silva2014_RustPhylogenomics/wiki/Codeml-Parser)
 
 
 
