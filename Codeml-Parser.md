@@ -7,11 +7,17 @@ The codeml_parser.py script was developed to parse the output files of the branc
 For the script to work properly, the output files of codeml must be in a specific structure. Assuming that the script is being executed from some arbitrary directory, this directory must contain a sub-directory for each gene alignment and each gene alignment sub-directory should contain two further sub-directories for the Alternative and Null models. In essence the structure should be like this:
 
 ./ [working directory where the script is executed]
+
 ./Gene1
+
 ./Gene1/Alternative/ [this directory contains the output file for the alternative model]
+
 ./Gene1/Null/ [this directory contains the output file for the null model]
+
 ./Gene2/Alternative/
+
 ./Gene2/Null/
+
 (...)
 
 Once the script is successfully executed, it will create the table and plots in the working directory. If the script is executed with all option, it will create the following files:
